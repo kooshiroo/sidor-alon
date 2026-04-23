@@ -14,6 +14,7 @@ public class SetterInjectionExample implements Example {
 
     @Override
     public void run() {
+        System.out.println("setter injection");
         someService.doService();
     }
 

@@ -11,6 +11,7 @@ public class FieldInjectionExample implements Example {
 
     @Override
     public void run() {
+        System.out.println("field injection");
         someService.doService();
     }
 }
